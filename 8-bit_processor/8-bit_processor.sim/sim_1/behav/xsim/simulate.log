@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+Time=0 | Opcode=xxx | acout=00001111 | mData=00000001 | alout=00000000 | zr=1
+Time=4000 | Opcode=000 | acout=00001111 | mData=00000001 | alout=00000000 | zr=1
+Time=10000 | Opcode=000 | acout=00001111 | mData=00000001 | alout=00010000 | zr=0
+Time=14000 | Opcode=001 | acout=00001111 | mData=00000001 | alout=00010000 | zr=0
+Time=20000 | Opcode=001 | acout=00001111 | mData=00000001 | alout=00001110 | zr=0
+Time=24000 | Opcode=010 | acout=00001111 | mData=00000001 | alout=00001110 | zr=0
+Time=30000 | Opcode=010 | acout=00001111 | mData=00000001 | alout=00000001 | zr=0
+Time=34000 | Opcode=011 | acout=00001111 | mData=00000001 | alout=00000001 | zr=0
+Time=40000 | Opcode=011 | acout=00001111 | mData=00000001 | alout=00001111 | zr=0
+Time=44000 | Opcode=100 | acout=00001111 | mData=00000001 | alout=00001111 | zr=0
+Time=50000 | Opcode=100 | acout=00001111 | mData=00000001 | alout=00001110 | zr=0
+Time=54000 | Opcode=101 | acout=00001111 | mData=00000001 | alout=00001110 | zr=0
+Time=60000 | Opcode=101 | acout=00001111 | mData=00000001 | alout=11110000 | zr=0
+Time=64000 | Opcode=110 | acout=00001111 | mData=00000001 | alout=11110000 | zr=0
+Time=70000 | Opcode=110 | acout=00001111 | mData=00000001 | alout=00000001 | zr=0
+Time=74000 | Opcode=111 | acout=00001111 | mData=00000001 | alout=00000001 | zr=0
+Time=80000 | Opcode=111 | acout=00001111 | mData=00000001 | alout=00001111 | zr=0
+Time=84000 | Opcode=000 | acout=00000000 | mData=00000000 | alout=00001111 | zr=0
+Time=90000 | Opcode=000 | acout=00000000 | mData=00000000 | alout=00000000 | zr=1

@@ -1,0 +1,11 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/Xilinx/Vivado_projects/8-bit_processor/8-bit_processor.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/alu.v,1754058165,verilog,,D:/Xilinx/Vivado_projects/8-bit_processor/alu_tb.v,,alu,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/alu_tb.v,1754061753,verilog,,,,alu_tb,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/control_unit.v,1754106942,verilog,,D:/Xilinx/Vivado_projects/8-bit_processor/instruction_reg.v,,control_unit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/instruction_reg.v,1754107051,verilog,,D:/Xilinx/Vivado_projects/8-bit_processor/memory.v,,instruction_reg,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/memory.v,1754107762,verilog,,D:/Xilinx/Vivado_projects/8-bit_processor/system_tb.v,,memory,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Xilinx/Vivado_projects/8-bit_processor/system_tb.v,1754108048,verilog,,,,system_tb,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
